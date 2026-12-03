@@ -1,52 +1,67 @@
-# Compiled object files
+# ---------- Build output ----------
+# Object files
 *.o
 *.obj
 
-# Compiled static libraries
+# Static / dynamic libraries
 *.lib
 *.a
-
-# Compiled dynamic libraries
 *.dll
 *.so
 *.dylib
 
-# Executable files
+# Executables (by extension)
 *.exe
 *.out
 *.app
+
+# Executables with no extension, built from the sources in this repo
+Basics/ptimize
+MakeFile/output
+learnBoost/output
+StringClass/main1
+system_calls/epoll/client
+system_calls/epoll/server
+system_calls/epoll/main
+
+# Precompiled headers
+*.gch
+*.pch
 
 # Debug files
 *.dSYM/
 *.stackdump
 
-# Generated files
-*.gch
-*.pch
-
-# Boost build files
-bin.v2/
-*.bjam
-*.log
-
-# CMake build files
+# ---------- CMake ----------
+# Build each CMake project out of source, in a build/ directory
+build/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
+CTestTestfile.cmake
+# Note: Makefiles are NOT ignored here, because MakeFile/ and learnBoost/
+# contain hand-written ones. CMake-generated Makefiles sit inside build/.
 
-# Code::Blocks workspace files
+# ---------- Boost ----------
+bin.v2/
+*.bjam
+
+# ---------- Profiling ----------
+perf.data
+perf.data.old
+*.log
+gmon.out
+
+# ---------- Editors / IDEs ----------
+.vscode/
+.idea/
 *.workspace
 *.layout
-
-# Qt Creator files
 *.pro.user
 *.qmake.stash
 *.qmake.cache
-
-# Visual Studio Code files
-.vscode/
-
-# Other files
 *.swp
 *~
+
+# ---------- OS ----------
+.DS_Store
